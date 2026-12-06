@@ -5,6 +5,19 @@ const INTERVAL_MS = 3000;
 const SWIPE_THRESHOLD = 40;
 
 const slides = [
+
+  {
+    src: "/images/family.png",
+    alt: "Ponia'g Bandhani Hing compounded asafoetida jar",
+    title: "Family Pack Hing",
+    hindi: "हर खाने में स्वाद",
+  },
+  {
+    src: "/images/familypack.png",
+    alt: "Ponia'g Bandhani Hing compounded asafoetida jar",
+    title: "Family Pack Hing",
+    hindi: "हर खाने में स्वाद",
+  },
   {
     src: "/images/hing25g.png",
     alt: "Ponia'g Hathrasi Hing glass jar with hing pieces",
@@ -20,9 +33,10 @@ const slides = [
   {
     src: "/images/hingcompound.png",
     alt: "Ponia'g Bandhani Hing compounded asafoetida jar",
-    title: "Bandhani Hing",
+    title: "Bandhani Compound Hing",
     hindi: "हर खाने में स्वाद",
   },
+  
 ];
 
 const HeroSlider = () => {
