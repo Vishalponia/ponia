@@ -6,9 +6,9 @@
 import React from "react";
 
 const productImages = {
-  premium: "/images/hing.jpg",
-  family: "/images/hing1.jpg",
-  classic: "/images/hing2.jpg",
+  premium: "/images/hing5g.png",
+  family: "/images/hingcompound.png",
+  classic: "/images/hing25g.png",
 };
 
 const getProductImage = (product) => {
