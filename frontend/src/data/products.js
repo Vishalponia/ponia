@@ -34,6 +34,17 @@ export const products = [
   },
   {
     id: 4,
+    name: "100% Pure Hing",
+    hindiName: "100% शुद्ध और प्राकृतिक हींग",
+    size: "10g",
+    price: 200,
+    oldPrice: 250,
+    tag: "Value Pack",
+    description: "Bring the signature taste of hing to your family kitchen.",
+    type: "pure",
+  },
+  {
+    id: 5,
     name: "Family Pack Hing",
     hindiName: "फैमिली पैक हींग",
     size: "10g+25g+25g",

@@ -10,6 +10,7 @@ const productImages = {
   compounded: "/images/hingcompound.png",
   classic: "/images/hing25g.png",
   family: "/images/familypack.png",
+  pure: "/images/hing10gm.png",
   
 };
 
