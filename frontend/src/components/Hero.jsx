@@ -18,7 +18,7 @@ const Hero = () => {
 
       <div className="relative mx-auto max-w-[1440px] px-5 sm:px-8 lg:px-12">
 
-        <div className="grid items-center gap-8 py-6 sm:gap-10 sm:py-12 lg:min-h-[calc(100vh-80px)] lg:grid-cols-2 lg:gap-14 lg:py-16">
+        <div className="grid items-center gap-8 py-4 sm:gap-10 sm:py-12 lg:min-h-[calc(100vh-80px)] lg:grid-cols-2 lg:gap-14 lg:py-16">
 
           {/* LEFT CONTENT */}
           <div className="relative z-10 mx-auto w-full max-w-2xl lg:mx-0">
@@ -126,7 +126,7 @@ const Hero = () => {
           </div>
 
           {/* PHOTO SLIDER */}
-          <div className="relative order-first mx-auto w-full max-w-md sm:max-w-lg lg:order-none lg:max-w-[480px]">
+          <div className="relative order-first -mx-2 sm:mx-auto sm:w-full sm:max-w-lg lg:order-none lg:max-w-[480px]">
             <div className="pointer-events-none absolute -inset-4 rounded-[2.5rem] bg-blue-100/70 blur-2xl sm:-inset-6" />
             <HeroSlider />
           </div>

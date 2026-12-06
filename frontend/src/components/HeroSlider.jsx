@@ -1,29 +1,12 @@
 import React, { useCallback, useEffect, useRef, useState } from "react";
-import { FiChevronLeft, FiChevronRight } from "react-icons/fi";
+import { Link } from "react-router-dom";
+import { FiArrowRight, FiChevronLeft, FiChevronRight } from "react-icons/fi";
+import { heroSlides } from "../data/heroSlides";
 
 const INTERVAL_MS = 3000;
 const SWIPE_THRESHOLD = 40;
 
-const slides = [
-  {
-    src: "/images/hing25g.png",
-    alt: "Ponia'g Hathrasi Hing glass jar with hing pieces",
-    title: "Pure Hathrasi Hing",
-    hindi: "शुद्ध हाथरसी हींग",
-  },
-  {
-    src: "/images/hing5g.png",
-    alt: "Ponia'g Hathrasi Hing small jar on a wooden board",
-    title: "Rich, Strong Aroma",
-    hindi: "बेहतरीन खुशबू",
-  },
-  {
-    src: "/images/hingcompound.png",
-    alt: "Ponia'g Bandhani Hing compounded asafoetida jar",
-    title: "Bandhani Hing",
-    hindi: "हर खाने में स्वाद",
-  },
-];
+const slides = heroSlides;
 
 const HeroSlider = () => {
   const [index, setIndex] = useState(0);
@@ -70,7 +53,7 @@ const HeroSlider = () => {
       onBlur={() => setPaused(false)}
     >
       <div
-        className="relative aspect-square overflow-hidden rounded-3xl bg-slate-100 shadow-2xl shadow-blue-950/15 ring-1 ring-slate-200 lg:aspect-[4/5] lg:rounded-[2rem]"
+        className="relative aspect-[4/5] overflow-hidden rounded-2xl sm:aspect-square sm:rounded-3xl bg-slate-100 shadow-2xl shadow-blue-950/15 ring-1 ring-slate-200 lg:aspect-[4/5] lg:rounded-[2rem]"
         onTouchStart={onTouchStart}
         onTouchEnd={onTouchEnd}
       >
@@ -98,15 +81,24 @@ const HeroSlider = () => {
           ))}
         </div>
 
-        <div className="pointer-events-none absolute inset-x-0 bottom-0 h-2/5 bg-gradient-to-t from-navy/85 via-navy/40 to-transparent" />
+        <div className="pointer-events-none absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-navy/90 via-navy/45 to-transparent" />
 
-        <div className="pointer-events-none absolute bottom-0 left-0 right-0 p-4 sm:p-6">
-          <p key={`hindi-${index}`} className="animate-toast-in text-xs font-semibold text-gold-light sm:text-sm">
+        <div className="absolute bottom-0 left-0 right-0 p-5 pb-6 sm:p-6">
+          <p key={`hindi-${index}`} className="animate-toast-in text-sm font-semibold text-gold-light">
             {slides[index].hindi}
           </p>
-          <p key={`title-${index}`} className="mt-0.5 animate-toast-in text-lg font-extrabold text-white sm:text-2xl">
+          <p key={`title-${index}`} className="mt-0.5 animate-toast-in text-2xl font-extrabold text-white">
             {slides[index].title}
           </p>
+          {slides[index].link && (
+            <Link
+              to={slides[index].link}
+              className="mt-3 inline-flex items-center gap-1.5 rounded-full bg-white px-4 py-2 text-sm font-bold text-navy shadow-md transition hover:bg-gold-light"
+            >
+              Shop Now
+              <FiArrowRight />
+            </Link>
+          )}
         </div>
 
         <img
@@ -132,7 +124,7 @@ const HeroSlider = () => {
           <FiChevronRight size={22} />
         </button>
 
-        <div className="absolute bottom-4 right-4 flex gap-1.5 sm:bottom-6 sm:right-6">
+        <div className="absolute bottom-6 right-5 flex gap-1.5 sm:right-6">
           {slides.map((slide, i) => (
             <button
               key={slide.src}
