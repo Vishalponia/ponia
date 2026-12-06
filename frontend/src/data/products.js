@@ -30,7 +30,7 @@ export const products = [
     oldPrice: 149,
     tag: "Value Pack",
     description: "Bring the signature taste of hing to your family kitchen.",
-    type: "family",
+    type: "compounded",
   },
   {
     id: 4,

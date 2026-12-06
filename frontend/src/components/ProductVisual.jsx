@@ -7,7 +7,7 @@ import React from "react";
 
 const productImages = {
   premium: "/images/hing5g.png",
-  family: "/images/hingcompound.png",
+  compounded: "/images/hingcompound.png",
   classic: "/images/hing25g.png",
   family: "/images/familypack.png",
   
