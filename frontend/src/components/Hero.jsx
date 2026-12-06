@@ -30,8 +30,8 @@ const Hero = () => {
                 <span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-blue-600" />
               </span>
 
-              <span className="text-xs font-bold uppercase tracking-[0.15em] text-green-600 sm:text-sm">
-                Free Home Delivery on all Ponia'g Hing Orders
+              <span className="text-xs font-extrabold uppercase tracking-[0.20em] text-red-600 sm:text-sm">
+                Free Home Delivery on all Ponia'g Hing Products
               </span>
             </div>
 
