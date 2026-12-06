@@ -126,7 +126,7 @@ const Hero = () => {
           </div>
 
           {/* PHOTO SLIDER */}
-          <div className="relative order-first mx-auto w-full max-w-xl lg:order-none lg:max-w-none">
+          <div className="relative order-first mx-auto w-full max-w-md sm:max-w-lg lg:order-none lg:max-w-[480px]">
             <div className="pointer-events-none absolute -inset-4 rounded-[2.5rem] bg-blue-100/70 blur-2xl sm:-inset-6" />
             <HeroSlider />
           </div>
