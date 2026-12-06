@@ -6,23 +6,21 @@ const SWIPE_THRESHOLD = 40;
 
 const slides = [
   {
-    src: "/images/hing.jpg",
-    alt: "Hing powder in a wooden spoon with hing resin pieces",
+    src: "/images/hing25g.png",
+    alt: "Ponia'g Hathrasi Hing glass jar with hing pieces",
     title: "Pure Hathrasi Hing",
     hindi: "शुद्ध हाथरसी हींग",
   },
   {
-    src: "/images/hing1.jpg",
-    alt: "Bowl of fresh hing powder with hing resin",
+    src: "/images/hing5g.png",
+    alt: "Ponia'g Hathrasi Hing small jar on a wooden board",
     title: "Rich, Strong Aroma",
     hindi: "बेहतरीन खुशबू",
-    // This photo has a white border baked in; zoom past it.
-    imgClass: "scale-[1.2]",
   },
   {
-    src: "/images/hing2.jpg",
-    alt: "Hing powder served in a wooden bowl",
-    title: "A Pinch for Every Dish",
+    src: "/images/hingcompound.png",
+    alt: "Ponia'g Bandhani Hing compounded asafoetida jar",
+    title: "Bandhani Hing",
     hindi: "हर खाने में स्वाद",
   },
 ];
@@ -72,7 +70,7 @@ const HeroSlider = () => {
       onBlur={() => setPaused(false)}
     >
       <div
-        className="relative aspect-[4/3] overflow-hidden rounded-3xl bg-slate-100 shadow-2xl shadow-blue-950/15 ring-1 ring-slate-200 sm:aspect-[5/4] lg:aspect-square lg:rounded-[2rem]"
+        className="relative aspect-square overflow-hidden rounded-3xl bg-slate-100 shadow-2xl shadow-blue-950/15 ring-1 ring-slate-200 lg:aspect-[4/5] lg:rounded-[2rem]"
         onTouchStart={onTouchStart}
         onTouchEnd={onTouchEnd}
       >
@@ -94,7 +92,7 @@ const HeroSlider = () => {
                 alt={slide.alt}
                 loading={i === 0 ? "eager" : "lazy"}
                 draggable="false"
-                className={`h-full w-full select-none object-cover ${slide.imgClass ?? ""}`}
+                className="h-full w-full select-none object-cover"
               />
             </div>
           ))}
