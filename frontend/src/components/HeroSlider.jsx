@@ -38,7 +38,7 @@ const slides = [
     hindi: "हर खाने में स्वाद",
   },
   {
-    src: "/images/hing10gm.png",
+    src: "/images/hing10g.jpeg",
     alt: "Ponia'g Bandhani Hing compounded asafoetida jar",
     title: "Ponia'g 10gm Hing",
     hindi: "हर खाने में स्वाद",
