@@ -9,7 +9,7 @@ const slides = [
   {
     src: "/images/family.png",
     alt: "Ponia'g Bandhani Hing compounded asafoetida jar",
-    title: "Family Pack Hing",
+    title: "Ponia'g Hing",
     hindi: "हर खाने में स्वाद",
   },
   {

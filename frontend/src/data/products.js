@@ -36,11 +36,11 @@ export const products = [
     id: 4,
     name: "Family Pack Hing",
     hindiName: "फैमिली पैक हींग",
-    size: "10+25+25g",
+    size: "10g+25g+25g",
     price: 600,
     oldPrice: 700,
     tag: "Value Pack",
-    description: "Bring the signature taste of hing to your family kitchen.",
+    description: "Premium hing 10g + 25g natural hing + 25g Compounded hing to your family kitchen.",
     type: "family",
   },
 ];
