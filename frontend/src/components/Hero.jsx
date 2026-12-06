@@ -5,8 +5,8 @@ import {
   FiArrowRight,
   FiPlay,
   FiCheck,
-  FiStar,
 } from "react-icons/fi";
+import HeroSlider from "./HeroSlider";
 
 const Hero = () => {
   return (
@@ -18,13 +18,13 @@ const Hero = () => {
 
       <div className="relative mx-auto max-w-[1440px] px-5 sm:px-8 lg:px-12">
 
-        <div className="grid items-center gap-10 py-10 sm:py-16 lg:min-h-[calc(100vh-80px)] lg:grid-cols-2 lg:gap-8 lg:py-16">
+        <div className="grid items-center gap-8 py-6 sm:gap-10 sm:py-12 lg:min-h-[calc(100vh-80px)] lg:grid-cols-2 lg:gap-14 lg:py-16">
 
           {/* LEFT CONTENT */}
           <div className="relative z-10 mx-auto w-full max-w-2xl lg:mx-0">
 
             {/* PREMIUM BADGE */}
-            <div className="mb-7 inline-flex items-center gap-2.5 rounded-full border border-blue-100 bg-blue-50/80 px-4 py-2.5 shadow-sm">
+            <div className="mb-5 inline-flex items-center gap-2.5 sm:mb-7 rounded-full border border-blue-100 bg-blue-50/80 px-4 py-2.5 shadow-sm">
               <span className="relative flex h-2.5 w-2.5">
                 <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-blue-500 opacity-40" />
                 <span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-blue-600" />
@@ -36,7 +36,7 @@ const Hero = () => {
             </div>
 
             {/* MAIN HEADING */}
-            <h1 className="text-5xl font-extrabold leading-[1.08] tracking-tight text-navy sm:text-6xl lg:text-6xl xl:text-7xl">
+            <h1 className="text-4xl font-extrabold leading-[1.08] tracking-tight text-navy sm:text-6xl lg:text-6xl xl:text-7xl">
               Small Pinch.
               <br />
 
@@ -59,7 +59,7 @@ const Hero = () => {
             </h1>
 
             {/* HINDI HEADING */}
-            <h2 className="mt-7 text-xl font-bold leading-relaxed text-slate-800 sm:text-2xl">
+            <h2 className="mt-5 text-lg sm:mt-7 sm:text-xl font-bold leading-relaxed text-slate-800 lg:text-2xl">
               हर खाने में स्वाद और खुशबू का एहसास।
             </h2>
 
@@ -125,79 +125,10 @@ const Hero = () => {
             </div>
           </div>
 
-          {/* RIGHT PRODUCT SHOWCASE */}
-          <div className="relative mx-auto flex w-full max-w-xl items-center justify-center py-8 lg:justify-end lg:py-0">
-
-            {/* SOFT BLUE HALO */}
-            <div className="absolute h-[300px] w-[300px] rounded-full bg-blue-100/80 blur-2xl sm:h-[410px] sm:w-[410px] lg:h-[470px] lg:w-[470px]" />
-
-            {/* OUTER CIRCLE */}
-            <div className="absolute h-[300px] w-[300px] rounded-full border border-blue-200/80 sm:h-[410px] sm:w-[410px] lg:h-[470px] lg:w-[470px]" />
-
-            {/* INNER CIRCLE */}
-            <div className="absolute h-[245px] w-[245px] rounded-full border border-dashed border-blue-200 sm:h-[340px] sm:w-[340px] lg:h-[390px] lg:w-[390px]" />
-
-            {/* PRODUCT STAGE */}
-            <div className="relative z-10 flex aspect-[4/5] w-[280px] items-center justify-center sm:w-[350px] lg:w-[400px]">
-
-              {/* Replace this placeholder with your real product image */}
-              <div className="relative flex h-[90%] w-[78%] flex-col items-center justify-center overflow-hidden rounded-[32px] border border-white bg-gradient-to-br from-white via-blue-50 to-blue-100 p-5 shadow-2xl shadow-blue-900/10 transition duration-500 hover:-translate-y-2 sm:rounded-[40px] sm:p-8">
-
-                {/* LIGHT EFFECT */}
-                <div className="pointer-events-none absolute -right-12 -top-12 h-40 w-40 rounded-full bg-white/90 blur-2xl" />
-
-                <img
-                  src="/images/poniag-logo.png"
-                  alt="Ponia'g Hathrasi Hing logo"
-                  className="relative h-40 w-40 rounded-full shadow-xl shadow-blue-900/15 sm:h-52 sm:w-52"
-                />
-
-                <div className="my-6 h-1 w-16 rounded-full bg-gold" />
-
-                <p className="text-center text-lg font-bold text-navy sm:text-xl">
-                  Pure. Rich. Aromatic.
-                </p>
-
-                <p className="mt-2 text-center text-xs leading-6 text-slate-500 sm:text-sm">
-                  A little pinch, a lot of flavour.
-                </p>
-
-              </div>
-            </div>
-
-            {/* FLOATING QUALITY CARD */}
-            <div className="absolute right-0 top-6 z-20 rounded-2xl border border-white bg-white/95 p-4 shadow-xl shadow-slate-900/10 backdrop-blur sm:right-1 sm:top-10 sm:p-5">
-              <div className="flex items-center gap-3">
-                <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-blue-50 text-blue-700">
-                  <FiStar size={21} />
-                </div>
-
-                <div>
-                  <p className="text-xs font-medium text-slate-500">
-                    Made for your kitchen
-                  </p>
-                  <p className="mt-1 text-sm font-extrabold text-slate-900 sm:text-base">
-                    Everyday Flavour
-                  </p>
-                </div>
-              </div>
-            </div>
-
-            {/* FLOATING HINDI CARD */}
-            <div className="absolute bottom-5 left-0 z-20 rounded-2xl bg-blue-700 px-5 py-4 text-white shadow-xl shadow-blue-900/20 sm:bottom-10 sm:left-0 sm:px-6">
-              <p className="text-xs font-medium text-blue-100">
-                स्वाद जो याद रहे
-              </p>
-
-              <p className="mt-1 text-base font-extrabold sm:text-lg">
-                खुशबू हर रसोई की
-              </p>
-            </div>
-
-            {/* DECORATIVE DOTS */}
-            <div className="absolute right-12 top-1/4 h-3 w-3 rounded-full bg-blue-500/60" />
-            <div className="absolute bottom-1/4 right-2 h-2 w-2 rounded-full bg-sky-400" />
-
+          {/* PHOTO SLIDER */}
+          <div className="relative order-first mx-auto w-full max-w-xl lg:order-none lg:max-w-none">
+            <div className="pointer-events-none absolute -inset-4 rounded-[2.5rem] bg-blue-100/70 blur-2xl sm:-inset-6" />
+            <HeroSlider />
           </div>
         </div>
       </div>
